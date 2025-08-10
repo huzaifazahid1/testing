@@ -1,0 +1,20 @@
+{
+  "name": "test-repo-analyzer",
+  "version": "0.1",
+  "components": [
+    "frontend",
+    "backend",
+    "scripts",
+    "docs",
+    "security"
+  ],
+  "intentional_issues": [
+    "hardcoded_credentials",
+    "outdated_dependencies",
+    "insecure_config",
+    "missing_tests_frontend",
+    "busy_wait_sleep",
+    "unused_variables",
+    "lint_warnings"
+  ]
+}
